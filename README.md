@@ -1,3 +1,2 @@
 # hi there 
-welcome to my github 
-hi
+welcome to my github
